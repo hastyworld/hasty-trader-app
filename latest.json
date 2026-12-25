@@ -1,8 +1,8 @@
 {
- "code": 9,
- "name": "1.8",
- "file": "HastyTrader-9.apk",
- "size": 98994,
- "sha256": "03d1dafba3717137eb8026c1e9819d8e03b40fd30271dd53bd4292b59a30edb1",
- "notes": "스스로 배우는 초단타로 새로 시작: 롱·숏, 레버리지 5배, 1분마다 차트와 내 거래로 학습. 학습 현황과 EMA·BOLL·MAVOL 차트 추가"
+ "code": 10,
+ "name": "1.9",
+ "file": "HastyTrader-10.apk",
+ "size": 98991,
+ "sha256": "9bbf2c4471bc1aeb06fa57587ecda10afed3810bbac8a25bc5f5eeb6308cf4ae",
+ "notes": "응답을 한 번 놓쳤을 때 연결이 끊긴 것처럼 보이던 문제와 1분마다 하는 판단이 15초 늦던 문제를 고침, 연결 상태 표시 추가"
 }
