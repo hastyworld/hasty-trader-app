@@ -1,8 +1,8 @@
 {
- "code": 8,
- "name": "1.7",
- "file": "HastyTrader-8.apk",
- "size": 78514,
- "sha256": "a4de03cca6e4165fbebcd168b0bafc893bff0b16f20329eaf6e51b98cff28ae5",
- "notes": "선물 단타로 바뀌었습니다. 선물에서 쓸 수 있는 금액만 보이고, 거래량 상위 10개 코인을 레이더와 그래프로 보여 줍니다. 봇은 멈춰 있으니 시작을 눌러 주세요"
+ "code": 9,
+ "name": "1.8",
+ "file": "HastyTrader-9.apk",
+ "size": 98994,
+ "sha256": "03d1dafba3717137eb8026c1e9819d8e03b40fd30271dd53bd4292b59a30edb1",
+ "notes": "스스로 배우는 초단타로 새로 시작: 롱·숏, 레버리지 5배, 1분마다 차트와 내 거래로 학습. 학습 현황과 EMA·BOLL·MAVOL 차트 추가"
 }
