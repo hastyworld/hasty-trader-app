@@ -1,8 +1,8 @@
 {
- "code": 6,
- "name": "1.5",
- "file": "HastyTrader-6.apk",
- "size": 74415,
- "sha256": "eadaeb3cb1f70e2f5e58385bec89c82f72a94d69178734e4cbe81d321e9403df",
- "notes": "바이낸스 데모 트레이딩 계좌를 연결할 수 있습니다. API Key와 Secret Key를 넣으면 됩니다"
+ "code": 7,
+ "name": "1.6",
+ "file": "HastyTrader-7.apk",
+ "size": 74416,
+ "sha256": "44f75e1bc61d8de8cf7fdad1aae605c0b56b5892c03aad4cbf5d947e16f0f796",
+ "notes": "설정에서도 새 버전을 바로 설치할 수 있고, 업데이트 버튼을 누르면 결과를 알려 줍니다"
 }
