@@ -1,8 +1,8 @@
 {
- "code": 3,
- "name": "1.2",
- "file": "HastyTrader-3.apk",
- "size": 70321,
- "sha256": "3db578ab1481b2beb2b971e303eef44e9b9b51673d0f90ce9b333f9474eacb8b",
- "notes": "앱이 새 버전을 스스로 받아 설치합니다"
+ "code": 4,
+ "name": "1.3",
+ "file": "HastyTrader-4.apk",
+ "size": 70322,
+ "sha256": "4a910cd09a62b0be754203ec4ebfd5eb6762c38dca3e13cd1a0cd2e0825ca022",
+ "notes": "앱을 닫아 두고 봇을 꺼 두어도 새 버전을 받아 설치합니다"
 }
