@@ -1,8 +1,8 @@
 {
- "code": 13,
- "name": "1.12",
- "file": "HastyTrader-13.apk",
- "size": 107184,
- "sha256": "40c10c56ffe10b5855a86a17009af25cf2c6fb9dc6e8f0892cb429c98dedb985",
- "notes": "거래량 순위에서 코인이 빠질 때 봇이 멈추던 오류 수정 (화면에 '내부 오류'가 뜨고 계속 재시도하던 문제)"
+ "code": 14,
+ "name": "1.13",
+ "file": "HastyTrader-14.apk",
+ "size": 107183,
+ "sha256": "7c2d23a3f8545f1a2a704ae723b7243d11481beac504baecb99e6dd6f460a0c6",
+ "notes": "데모 트레이딩은 하루 손실 한도와 안전 정지 없이 계속 거래하며 배웁니다 (본 계좌에는 두 한도가 그대로 적용됩니다)"
 }
