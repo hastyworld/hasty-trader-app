@@ -1,8 +1,8 @@
 {
- "code": 14,
- "name": "1.13",
- "file": "HastyTrader-14.apk",
- "size": 107183,
- "sha256": "7c2d23a3f8545f1a2a704ae723b7243d11481beac504baecb99e6dd6f460a0c6",
- "notes": "데모 트레이딩은 하루 손실 한도와 안전 정지 없이 계속 거래하며 배웁니다 (본 계좌에는 두 한도가 그대로 적용됩니다)"
+ "code": 15,
+ "name": "1.14",
+ "file": "HastyTrader-15.apk",
+ "size": 107184,
+ "sha256": "023e07ce1fefaff5bb0b7747a4043669d23a09bdca6deda582ccafb8521df391",
+ "notes": "데모는 동시 거래 수 제한과 손실 뒤 조심 없이 계속 거래하고, 끝난 거래를 모두 복기합니다 (본 계좌 제한은 그대로)"
 }
