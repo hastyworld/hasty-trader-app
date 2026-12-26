@@ -1,8 +1,8 @@
 {
- "code": 11,
- "name": "1.10",
- "file": "HastyTrader-11.apk",
+ "code": 12,
+ "name": "1.11",
+ "file": "HastyTrader-12.apk",
  "size": 103087,
- "sha256": "e13eb646996003abc2b98c63478468c69b75f6b1f16901031c2b226e65bf9eed",
- "notes": "USDT 계약으로 거래(USDC는 설정에서 고를 때만) · 기록을 표와 상세 보기로 · 레이더를 더 부드럽고 선명하게"
+ "sha256": "62d3cf5ea167aeb44de9705e19996bc9fae698dc82cafcc92d8d27de426cb0bf",
+ "notes": "기록 탭에 '거래 기록 복사' 버튼 추가: 끝난 거래 전체를 한 번에 복사해 붙여넣을 수 있습니다"
 }
