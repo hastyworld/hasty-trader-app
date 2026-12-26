@@ -1,8 +1,8 @@
 {
- "code": 10,
- "name": "1.9",
- "file": "HastyTrader-10.apk",
- "size": 98991,
- "sha256": "9bbf2c4471bc1aeb06fa57587ecda10afed3810bbac8a25bc5f5eeb6308cf4ae",
- "notes": "응답을 한 번 놓쳤을 때 연결이 끊긴 것처럼 보이던 문제와 1분마다 하는 판단이 15초 늦던 문제를 고침, 연결 상태 표시 추가"
+ "code": 11,
+ "name": "1.10",
+ "file": "HastyTrader-11.apk",
+ "size": 103087,
+ "sha256": "e13eb646996003abc2b98c63478468c69b75f6b1f16901031c2b226e65bf9eed",
+ "notes": "USDT 계약으로 거래(USDC는 설정에서 고를 때만) · 기록을 표와 상세 보기로 · 레이더를 더 부드럽고 선명하게"
 }
