@@ -1,8 +1,8 @@
 {
- "code": 12,
- "name": "1.11",
- "file": "HastyTrader-12.apk",
- "size": 103087,
- "sha256": "62d3cf5ea167aeb44de9705e19996bc9fae698dc82cafcc92d8d27de426cb0bf",
- "notes": "기록 탭에 '거래 기록 복사' 버튼 추가: 끝난 거래 전체를 한 번에 복사해 붙여넣을 수 있습니다"
+ "code": 13,
+ "name": "1.12",
+ "file": "HastyTrader-13.apk",
+ "size": 107184,
+ "sha256": "40c10c56ffe10b5855a86a17009af25cf2c6fb9dc6e8f0892cb429c98dedb985",
+ "notes": "거래량 순위에서 코인이 빠질 때 봇이 멈추던 오류 수정 (화면에 '내부 오류'가 뜨고 계속 재시도하던 문제)"
 }
