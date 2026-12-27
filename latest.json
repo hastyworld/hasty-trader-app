@@ -1,8 +1,8 @@
 {
- "code": 15,
- "name": "1.14",
- "file": "HastyTrader-15.apk",
- "size": 107184,
- "sha256": "023e07ce1fefaff5bb0b7747a4043669d23a09bdca6deda582ccafb8521df391",
- "notes": "데모는 동시 거래 수 제한과 손실 뒤 조심 없이 계속 거래하고, 끝난 거래를 모두 복기합니다 (본 계좌 제한은 그대로)"
+ "code": 16,
+ "name": "1.15",
+ "file": "HastyTrader-16.apk",
+ "size": 107185,
+ "sha256": "12f08ec2a344530a9bcc93eacc9dc10c8d3ba186e74f75c9d7dcfc2cea81f4fe",
+ "notes": "봇이 연습을 채점할 때 나중에 배운 것이 섞이던 결함을 고쳤습니다 (방향 적중률과 예상이 실제에 가깝게 나옵니다)"
 }
