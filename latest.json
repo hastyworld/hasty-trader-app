@@ -1,8 +1,8 @@
 {
- "code": 28,
- "name": "1.27",
- "file": "HastyTrader-28.apk",
+ "code": 29,
+ "name": "1.28",
+ "file": "HastyTrader-29.apk",
  "size": 139951,
- "sha256": "e94f85ad05c98dca0831c281ffed34812b12938f4a70b97eb7e64a19c90abb0b",
- "notes": "데모 트레이딩 방식 변경: 목표 +1%, 손절 증거금의 -10%, 최대 4시간 보유 (본 계좌는 그대로)"
+ "sha256": "06eb05d6bb6434b31d3bfed99bb4a9cc3a3ad0959b68bb9e84e1b956a12bfbf2",
+ "notes": "주문 없이 멈춰 있던 종목을 스스로 정리하고, 그런 종목에는 들어가지 않습니다. 알림 소리를 껐습니다."
 }
